@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  color: var(--color-gray-9);
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.6rem;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a,
+label {
+  display: inline-block;
+}
+
+li {
+  list-style: none;
+}
+
+svg-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
